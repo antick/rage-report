@@ -7,3 +7,7 @@ engineStrict: true
 minimumReleaseAge: 2880
 allowBuilds:
   esbuild: true
+# svgo 4.1.0 (via astro) still requires css-what ^7; 8.1.0 fixes GHSA-4x64-245j-54h4 and GHSA-9j36-46c5-8qff.
+# Remove once svgo depends on css-what >=8.1.0.
+overrides:
+  css-what: 8.1.0
