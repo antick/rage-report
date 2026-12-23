@@ -1,6 +1,6 @@
 # Contributing
 
-Use Node 24.21.0 and pnpm 12.9.1. Run these commands from the repository root:
+Use Node 24.21.0 and pnpm 12.10.0. Run these commands from the repository root:
 
 ```sh
 pnpm install --frozen-lockfile

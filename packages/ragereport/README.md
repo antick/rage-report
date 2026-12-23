@@ -203,7 +203,7 @@ const html = renderHtml(report);
 
 ## Run from source
 
-Workspace development requires Node.js **24.16 or newer** and pnpm **12.9.1**. Use the pinned development version, Node **24.21.0 LTS** (`.nvmrc`).
+Workspace development requires Node.js **24.16 or newer** and pnpm **12.10.0**. Use the pinned development version, Node **24.21.0 LTS** (`.nvmrc`).
 
 Clone the repository, install the development tools, and build the CLI:
 
