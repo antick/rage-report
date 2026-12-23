@@ -4,7 +4,7 @@ Thanks for helping improve RageReport. Reader fixes, phonetic Hindi spelling var
 
 ## Local setup
 
-Use Node.js 24.16 or newer and pnpm 12.9.1. Run workspace commands from the repository root. The repository's `.nvmrc` selects the development version.
+Use Node.js 24.16 or newer and pnpm 12.10.0. Run workspace commands from the repository root. The repository's `.nvmrc` selects the development version.
 
 ```sh
 git clone https://github.com/antick/ragereport.git

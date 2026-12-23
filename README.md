@@ -34,7 +34,7 @@ This pnpm/Turborepo workspace keeps the CLI and its website together:
 | [`packages/ragereport`](packages/ragereport/README.md) | Publishable CLI and library, with zero runtime dependencies |
 | [`apps/landing`](apps/landing/README.md)               | Astro landing page for `ragereport.potion.sh`               |
 
-Use Node **24.21.0** (`.nvmrc`) and pnpm **12.9.1**. Install pnpm with `npm install --global pnpm@12.9.1` if needed.
+Use Node **24.21.0** (`.nvmrc`) and pnpm **12.10.0**. Install pnpm with `npm install --global pnpm@12.10.0` if needed.
 
 ### mise
 

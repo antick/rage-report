@@ -51,7 +51,7 @@ Create a Vercel project for this repository when ready to deploy. Use:
 | Include source files outside the Root Directory | Enabled        |
 | Output Directory                                | `dist`         |
 
-The app’s `vercel.json` installs pinned pnpm 12.9.1 and runs the landing build from the workspace root. This also builds the CLI needed to generate its real help preview. These settings follow [Vercel’s Turborepo guidance](https://vercel.com/docs/monorepos/turborepo).
+The app’s `vercel.json` installs pinned pnpm 12.10.0 and runs the landing build from the workspace root. This also builds the CLI needed to generate its real help preview. These settings follow [Vercel’s Turborepo guidance](https://vercel.com/docs/monorepos/turborepo).
 
 Add `ragereport.potion.sh` under the Vercel project’s Domains settings, then apply the DNS record Vercel supplies. No runtime adapter, environment variables, database, or secret is required for this static site. The canonical URL lives in `src/config/site.ts`; change it there if the production domain changes.
 
